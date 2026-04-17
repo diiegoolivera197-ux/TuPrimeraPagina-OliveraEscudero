@@ -1,0 +1,14 @@
+{% extends "blog/padre.html" %}
+{% block contenido %}
+<div class="bg-white p-4 rounded shadow-sm mx-auto" style="max-width: 600px;">
+    <h2 class="text-primary mb-4">Cargar Nuevo Autor</h2>
+    <form method="POST"> {% csrf_token %}
+        <div class="mb-3">
+            {{ miFormulario.as_p }}
+        </div>
+        <div class="d-grid">
+            <button type="submit" class="btn btn-primary">Guardar Datos</button>
+        </div>
+    </form>
+</div>
+{% endblock %}
